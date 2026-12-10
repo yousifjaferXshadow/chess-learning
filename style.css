@@ -4,9 +4,9 @@
     max-width: none;
 }
 body{
-    padding: 20px;
+    padding: 15px;
 }
-.h1{
+h1{
     text-align: center;
     margin: 10px;
     margin-top: 0;
@@ -28,5 +28,11 @@ img{
 @media (max-width: 768px){
     .img{
         flex-direction: column;
+    }
+}
+@media (prefers-color-scheme: dark){
+    body{
+        background-color: black;
+        color: white;
     }
 }
