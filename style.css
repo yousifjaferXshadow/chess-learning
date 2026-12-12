@@ -25,7 +25,7 @@ img{
 .img{
     display: flex;
 }
-h2{
+h1{
     color: blue;
     font-weight: bolder;
 }
@@ -43,7 +43,7 @@ span{
         background-color: black;
         color: white;
     }
-    h2{
+    h1{
         color: aqua;
     }
 }
