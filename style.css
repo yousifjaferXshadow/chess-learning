@@ -4,12 +4,13 @@
     max-width: none;
 }
 body{
-    padding: 15px;
+    padding: 10px;
 }
 .h1{
     text-align: center;
     margin: 10px;
     margin-top: 0;
+    color: gold;
 }
 p{
     font-size: x-large;
@@ -23,7 +24,14 @@ img{
 }
 .img{
     display: flex;
-    align-items: flex-start;
+}
+h2{
+    color: blue;
+    font-weight: bolder;
+}
+span{
+    color: red;
+    font-weight: bolder;
 }
 @media (max-width: 768px){
     .img{
@@ -34,5 +42,8 @@ img{
     body{
         background-color: black;
         color: white;
+    }
+    h2{
+        color: aqua;
     }
 }
