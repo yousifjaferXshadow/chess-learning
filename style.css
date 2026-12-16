@@ -14,8 +14,8 @@ body{
 }
 p{
     font-size: x-large;
-    margin: 10px;
-    margin-right: 0;
+    margin: 10px 0;
+    font-weight: bold;
 }
 img{
     max-width: 100%;
@@ -27,7 +27,6 @@ img{
 }
 h1{
     color: blue;
-    font-weight: bolder;
 }
 span{
     color: red;
